@@ -25,7 +25,7 @@ export default function Home() {
           <div className="absolute inset-0 ">
             <AnimatedBackground />
           </div>
-          
+
           {/* Hero Content */}
           <div className="relative z-10">
             <div className="container mx-auto px-12 pt-32">
@@ -42,8 +42,6 @@ export default function Home() {
             <Expertise />
             <ProjectsSection />
             <Experience />
-            <Publication />
-            <Extra />
             <EmailSection />
           </div>
           <Footer />
@@ -53,7 +51,7 @@ export default function Home() {
         <div className="hidden md:block bg-[rgba(0,0,0,0.8)] w-full">
           <ScrollVelocity
             texts={[
-              "Thank you for visiting my portfolio", 
+              "Thank you for visiting my portfolio",
               "Do connect with me",
             ]}
             velocity={100}

@@ -14,7 +14,7 @@ const HeroSection = () => {
         <div className="container mx-auto mobile-mb-80p sm:mb-[20%]">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}dc
+            animate={{ opacity: 1, y: 0 }} dc
             transition={{ duration: 0.8 }}
             className="text-center"
           >
@@ -35,29 +35,25 @@ const HeroSection = () => {
               >
                 <TypeAnimation
                   sequence={[
-                    "Shristi Sharan",
+                    "Rajesh N",
                     1000,
                     "Software Developer",
                     1000,
-                    "Web Solutions Engineer",
+                    "Backend Engineer",
                     1000,
-                    "OpenSource Contributor",
+                    "Python Developer",
                     1000,
                     "AI/ML Engineer",
                     1000,
-                    "Techie",
+                    "FastAPI Expert",
                     1000,
-                    "Developer",
+                    "Rajesh N",
                     1000,
-                    "Shristi Sharan",
+                    "RAG Pipeline Builder",
                     1000,
-                    "FullStack Developer",
+                    "LLM Integrations Specialist",
                     1000,
-                    "Frontend Developer",
-                    1000,
-                    "Backend Developer",
-                    1000,
-                    "Researcher",
+                    "Docker Enthusiast",
                     1000,
                     "Problem Solver",
                     1000,
@@ -70,15 +66,14 @@ const HeroSection = () => {
               </span>
             </h1>
             <p className="text-white text-base sm:text-lg mb-6 lg:text-xl drop-shadow-lg">
-              Passionate and versatile - Full Stack Software Developer & AI/Deep
-              Learning Engineer with skills, experience and development.
+              Software Developer specializing in scalable backend systems, REST APIs, and AI-powered applications
+              using Python, FastAPI, and Django.
               <br />
-              Open for exciting opportunities to contribute my all-in-one
-              expertise.
+              Experienced in LLM integration, RAG pipelines, and containerized deployments on Linux/Docker.
             </p>
             <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 w-full max-w-[8.5rem] sm:max-w-md mx-auto justify-center items-center">
               <Link
-                href="https://www.linkedin.com/in/shristi-sharan-605543227/"
+                href="https://www.linkedin.com/in/rajeshn2003"
                 className="w-32 sm:w-48 px-4 py-2 sm:px-8 sm:py-4 bg-gradient-to-r from-green-600 via-green-500 to-yellow-400 
                           hover:from-green-500 hover:to-yellow-300 text-white font-bold text-xs sm:text-lg
                           rounded-lg shadow-lg hover:shadow-xl transition-all duration-300

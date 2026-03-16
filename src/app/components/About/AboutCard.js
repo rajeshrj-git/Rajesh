@@ -4,9 +4,9 @@ import { useState, useEffect } from "react"
 import Image from "next/image"
 import { ImPointRight } from "react-icons/im"
 
-const introText = `Hey there! 👋 I'm Shristi Sharan — a Software Developer by passion, and an Electrical Engineer... well, by *academic destiny* 😅.\n— a builder at heart, engineer by training, and creator by curiosity and following the career in field by choice.\nMy journey into tech began with circuits and code, but I quickly found myself captivated by the power of Software development and Generative AI driving innovation. Whether it's automating complex workflows, designing intelligent systems, or working on real-time applications especially in healthcare, I love tackling challenges that sit at the intersection of logic and impact.`
+const introText = `Hey there! 👋 I'm Rajesh N — a Software Developer from Tamil Nadu, India.\nI specialize in building scalable backend systems, REST APIs, and AI-powered applications using Python, FastAPI, and Django.\nMy journey into tech has been driven by a deep passion for backend engineering, performance optimization, and exploring the intersection of traditional software development and modern AI/ML.\nFrom architecting high-performance FastAPI microservices to building end-to-end RAG pipelines with LangChain and ChromaDB, I love tackling challenges that create real, measurable impact.`
 
-const imageList = ["/images/me.jpeg", "/images/me1.JPG", "/images/me2.JPG", "/images/me3.JPG", "/images/me4.JPG"]
+const imageList = ["/images/me.jpeg"]
 
 function StreamingText({ text, speed = 20 }) {
   const [displayed, setDisplayed] = useState("")
@@ -120,14 +120,13 @@ function AboutCard() {
                 <div className="rounded-xl overflow-hidden relative group">
                   <Image
                     src={image || "/placeholder.svg"}
-                    alt={`Shristi Sharan ${index + 1}`}
+                    alt={`Rajesh N ${index + 1}`}
                     width={isMobile ? 200 : 280}
                     height={isMobile ? 280 : 400}
-                    className={`object-cover rounded-lg transition-all duration-300 ${
-                      isMobile
-                        ? "w-[180px] h-[240px] sm:w-[200px] sm:h-[280px]"
-                        : "w-[240px] h-[320px] md:w-[280px] md:h-[380px] lg:w-[320px] lg:h-[580px]"
-                    }`}
+                    className={`object-cover rounded-lg transition-all duration-300 ${isMobile
+                      ? "w-[180px] h-[240px] sm:w-[200px] sm:h-[280px]"
+                      : "w-[240px] h-[320px] md:w-[280px] md:h-[380px] lg:w-[320px] lg:h-[580px]"
+                      }`}
                     priority={index === 0}
                   />
 
@@ -154,9 +153,8 @@ function AboutCard() {
                 <button
                   key={index}
                   onClick={() => setCurrentIndex(index)}
-                  className={`w-2 h-2 rounded-full transition-all duration-300 ${
-                    index === currentIndex ? "bg-green-400 scale-125" : "bg-gray-600 hover:bg-gray-500"
-                  }`}
+                  className={`w-2 h-2 rounded-full transition-all duration-300 ${index === currentIndex ? "bg-green-400 scale-125" : "bg-gray-600 hover:bg-gray-500"
+                    }`}
                   aria-label={`Go to image ${index + 1}`}
                 />
               ))}
@@ -171,30 +169,29 @@ function AboutCard() {
           <StreamingText text={introText} speed={18} />
         </div>
         <p className="text-sm sm:text-base mb-2 mt-3 sm:mt-4 font-normal bg-gradient-to-r from-yellow-400 to-green-400 bg-clip-text text-transparent leading-relaxed">
-          My goal is to bridge the gap between tech and users by building and advocating for meaningful, user-centric
-          solutions.
+          My goal is to build robust, performant backend systems and AI-powered solutions that are both scalable and impactful.
         </p>
         <div className="mt-4 sm:mt-5 md:mt-6">
           <p className="text-sm sm:text-base text-white mb-2 font-normal">Apart from coding, I Love! doing :</p>
           <ul className="list-none pl-0 mb-3 sm:mb-4 space-y-1 sm:space-y-2">
             <li className="text-sm sm:text-base flex items-center text-white hover:text-green-400 transition-colors duration-200">
               <ImPointRight className="mr-2 text-base sm:text-lg md:text-xl text-green-400 flex-shrink-0" />
-              Art & Craft
+              Chess & Strategy Games
             </li>
             <li className="text-sm sm:text-base flex items-center text-white hover:text-green-400 transition-colors duration-200">
               <ImPointRight className="mr-2 text-base sm:text-lg md:text-xl text-green-400 flex-shrink-0" />
-              Cooking + Singing
+              Reading about AI & Tech Trends
             </li>
             <li className="text-sm sm:text-base flex items-center text-white hover:text-green-400 transition-colors duration-200">
               <ImPointRight className="mr-2 text-base sm:text-lg md:text-xl text-green-400 flex-shrink-0" />
-              Travelling
+              Exploring New Technologies
             </li>
           </ul>
         </div>
         <p className="text-xs sm:text-sm text-yellow-300 mb-1 sm:mb-2 font-normal leading-relaxed">
           You can always do more than you know-Never STOP Learning!
         </p>
-        <footer className="text-xs sm:text-sm text-green-400 font-normal">-Shristi</footer>
+        <footer className="text-xs sm:text-sm text-green-400 font-normal">-Rajesh</footer>
       </div>
     </div>
   )

@@ -19,17 +19,17 @@ function Toolstack() {
   const tools = [
     { icon: <SiVisualstudiocode />, name: "VS Code" },
     { icon: <SiPostman />, name: "Postman" },
-    { icon: <SiSlack />, name: "Slack" },
+    // { icon: <SiSlack />, name: "Slack" },
     { icon: <FaAws />, name: "AWS" },
     { icon: <FaLinux />, name: "Linux" },
-    { icon: <FaFigma />, name: "Figma" },
+    // { icon: <FaFigma />, name: "Figma" },
     { icon: <SiVercel />, name: "Vercel" },
-    { icon: <VscAzure />, name: "Azure" },
+    // { icon: <VscAzure />, name: "Azure" },
     { icon: <SiFlask />, name: "Flask" },
     { icon: <SiDocker />, name: "Docker" },
     { icon: <SiKubernetes />, name: "Kubernetes" },
-    { icon: <SiXcode />, name: "Xcode" },
-    { icon: <FaShieldAlt />, name: "Network Security" },
+    // { icon: <SiXcode />, name: "Xcode" },
+    // { icon: <FaShieldAlt />, name: "Network Security" },
   ]
 
   const itemsPerSlide = 6
@@ -59,12 +59,12 @@ function Toolstack() {
               <SiPostman />
             </div>
           </Col>
-          <Col xs={4} md={2} className="tech-icons">
+          {/* <Col xs={4} md={2} className="tech-icons">
             <div className="icon-wrapper">
               <span className="icon-label">Slack</span>
               <SiSlack />
             </div>
-          </Col>
+          </Col> */}
           <Col xs={4} md={2} className="tech-icons">
             <div className="icon-wrapper">
               <span className="icon-label">AWS</span>
@@ -77,24 +77,24 @@ function Toolstack() {
               <FaLinux />
             </div>
           </Col>
-          <Col xs={4} md={2} className="tech-icons">
+          {/* <Col xs={4} md={2} className="tech-icons">
             <div className="icon-wrapper">
               <span className="icon-label">Figma</span>
               <FaFigma />
             </div>
-          </Col>
+          </Col> */}
           <Col xs={4} md={2} className="tech-icons">
             <div className="icon-wrapper">
               <span className="icon-label">Vercel</span>
               <SiVercel />
             </div>
           </Col>
-          <Col xs={4} md={2} className="tech-icons">
+          {/* <Col xs={4} md={2} className="tech-icons">
             <div className="icon-wrapper">
               <span className="icon-label">Azure</span>
               <VscAzure />
             </div>
-          </Col>
+          </Col> */}
           <Col xs={4} md={2} className="tech-icons">
             <div className="icon-wrapper">
               <span className="icon-label">Flask</span>
@@ -113,18 +113,18 @@ function Toolstack() {
               <SiKubernetes />
             </div>
           </Col>
-          <Col xs={4} md={2} className="tech-icons">
+          {/* <Col xs={4} md={2} className="tech-icons">
             <div className="icon-wrapper">
               <span className="icon-label">Xcode</span>
               <SiXcode />
             </div>
-          </Col>
-          <Col xs={4} md={2} className="tech-icons">
+          </Col> */}
+          {/* <Col xs={4} md={2} className="tech-icons">
             <div className="icon-wrapper">
               <span className="icon-label">Network Security</span>
               <FaShieldAlt />
             </div>
-          </Col>
+          </Col> */}
         </Row>
       </div>
 

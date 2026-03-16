@@ -66,15 +66,14 @@ const ExperienceCard = ({ experience, isExpanded, onClick, isLeft, isMobile }) =
     >
       <div
         onClick={onClick}
-        className={`rounded-xl shadow-lg p-3 sm:p-4 transition-all duration-300 ${
-          isExpanded ? "ring-2 ring-green-500 shadow-2xl" : ""
-        }`}
+        className={`rounded-xl shadow-lg p-3 sm:p-4 transition-all duration-300 ${isExpanded ? "ring-2 ring-green-500 shadow-2xl" : ""
+          }`}
         style={
           !isExpanded
             ? {
-                backgroundColor: "rgb(24 25 30)",
-                boxShadow: "0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px #f0f5ff",
-              }
+              backgroundColor: "rgb(24 25 30)",
+              boxShadow: "0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px #f0f5ff",
+            }
             : { backgroundColor: "rgb(24 25 30)" }
         }
       >
@@ -174,24 +173,24 @@ const ExperienceCard = ({ experience, isExpanded, onClick, isLeft, isMobile }) =
 const SkillsShowcase = ({ isMobile }) => {
   const skillCategories = [
     {
-      category: "Frontend",
-      skills: ["React", "Next.js", "TypeScript", "TailwindCSS", "Redux", "React Native", "MERN Stack"],
-      gradient: skillGradients.frontend,
-    },
-    {
-      category: "Backend",
-      skills: ["Node.js", "Express", "Python", "AWS", "Docker", "Kubernetes", "Big Data", "DSA", "Troubleshoot"],
+      category: "Languages & Backend",
+      skills: ["Python", "JavaScript", "SQL", "FastAPI", "Django", "Flask", "Microservices"],
       gradient: skillGradients.backend,
     },
     {
-      category: "AI/ML",
-      skills: ["LangChain", "LLM", "RAG", "Transformers", "NLP", "Computer Vision", "AI", "ML", "Deep Learning"],
+      category: "AI / ML",
+      skills: ["LLMs", "RAG", "LangChain", "TensorFlow", "Scikit-learn", "Pandas", "NumPy"],
       gradient: skillGradients.ai,
     },
     {
-      category: "Database & Tools",
-      skills: ["MongoDB", "SQL", "Git", "Jest", "FHIR", "HIPAA", "Google Cloud"],
+      category: "Databases",
+      skills: ["PostgreSQL", "MySQL", "SQL Server", "Redis", "ChromaDB", "SQLAlchemy"],
       gradient: skillGradients.database,
+    },
+    {
+      category: "DevOps & Tools",
+      skills: ["Docker", "Docker Compose", "Linux", "CI/CD", "Jenkins", "Git", "pytest"],
+      gradient: skillGradients.frontend,
     },
   ]
 
@@ -277,176 +276,69 @@ const Experience = () => {
   const experiences = [
     {
       id: "0",
-      company: "Google",
-      position: "Web Solutions Engineer",
-      location: "Bangalore",
-      timeline: "Jul 2025 - Present",
+      company: "OpsMonsters",
+      position: "Associate System Engineer",
+      location: "Tamil Nadu, India",
+      timeline: "Jun 2025 – Nov 2025",
       type: "Full Time Job",
-      logo: "/images/googlelogo.png",
-      description: ["Incoming Web Solutions Engineer at Google"],
+      logo: null,
+      description: [
+        "Architected scalable FastAPI backend services following REST best practices, reducing average API response time by 25% through async programming and connection pooling.",
+        "Optimized complex SQL queries across MySQL and PostgreSQL, achieving a 30% reduction in query execution time and improving application throughput.",
+        "Containerized 5+ applications using Docker and Docker Compose on Linux, enabling consistent staging-to-production deployments and eliminating environment drift.",
+        "Integrated Redis caching for high-frequency API endpoints, reducing database load by 40%.",
+      ],
       skills: [
-        { name: "Big Data", category: "backend" },
-        { name: "AI", category: "ai" },
-        { name: "ML", category: "ai" },
-        { name: "SQL", category: "database" },
-        { name: "Troubleshoot", category: "backend" },
-        { name: "MERN Stack", category: "frontend" },
-        { name: "DSA", category: "backend" },
+        { name: "FastAPI", category: "backend" },
+        { name: "Python", category: "backend" },
+        { name: "MySQL", category: "database" },
+        { name: "PostgreSQL", category: "database" },
+        { name: "Docker", category: "backend" },
+        { name: "Redis", category: "database" },
+        { name: "Async Programming", category: "backend" },
       ],
     },
     {
       id: "1",
-      company: "ixigo",
-      position: "Software Developer",
-      location: "Gurgaon",
-      timeline: "Feb 2025 - Jun 2025",
-      type: "Internship/PPO(paid)",
-      logo: "/images/Ixigo_logo.svg.png",
+      company: "Workcohol",
+      position: "Python Developer Intern",
+      location: "Remote",
+      timeline: "Feb 2025 – May 2025",
+      type: "Internship",
+      logo: null,
       description: [
-        "Contributed in scalable CMS to automate bookings and customer experience on Ixigo's booking platform.",
-        "Built and integrated an AI-powered email editor & generator with real-time HTML/CSS previews and dynamic workflows for template customization. Reduced manual effort by 60%, streamlining for faster campaign execution.",
-        "Implemented global search, duplicate detection, and document-backed recovery workflows for enhanced case handling. Boosted data integrity, reduced entry errors by 35%, and cut support queries by 25%",
-        "Contributed to TARA bot-help chat system with AI-driven automation and NLP enhancements, achieving a 1.5x faster customer query resolution and real-time CMS integration for seamless content updates.",
+        "Developed asynchronous REST APIs using FastAPI, delivering sub-100ms response times under load testing.",
+        "Designed normalized PostgreSQL schemas with indexing strategies, reducing query time by 20%.",
+        "Achieved 90% test coverage using pytest, reducing post-deployment defects by 35%.",
+        "Implemented JWT authentication and role-based access control (RBAC) for secure multi-user API access.",
       ],
       skills: [
-        { name: "MERN", category: "frontend" },
-        { name: "LangChain", category: "ai" },
-        { name: "AWS", category: "backend" },
-        { name: "SQL", category: "database" },
-        { name: "Docker", category: "backend" },
-        { name: "Kubernetes", category: "backend" },
+        { name: "FastAPI", category: "backend" },
+        { name: "Python", category: "backend" },
+        { name: "PostgreSQL", category: "database" },
+        { name: "pytest", category: "backend" },
+        { name: "JWT", category: "backend" },
+        { name: "RBAC", category: "backend" },
       ],
     },
     {
       id: "2",
-      company: "PostCare.AI",
-      position: "FullStack Developer Intern",
-      location: "Maryland, US - Remote",
-      timeline: "Jul 2024 - Feb 2025",
-      type: "Internship(paid)",
-      logo: "/images/postcareai.png",
-      description: [
-        "Developed a real-time healthcare dashboard and cross-platform app (React Native & Swift), streamlining EHR integration for 1,500+ user record access and ensuring a unified experience for both patients and providers.",
-        "Played a key role in designing and deploying an in-house AI-powered Health Bot using Llama 3 and RAG pipelines, improving personalized response to patients medical queries by 60% along with source citations.",
-        "Optimized API integrations and implemented FHIR standards for seamless EHR connectivity, reducing beta testing bugs by 65% and cutting data retrieval time by half while ensuring compliance with healthcare data protocols.",
-        "Enhanced web/app security by obfuscating and minifying frontend code, passing 200+ HIPAA security checks to protect sensitive patient data.",
-      ],
-      skills: [
-        { name: "MERN", category: "frontend" },
-        { name: "LLM", category: "ai" },
-        { name: "RAG", category: "ai" },
-        { name: "AWS", category: "backend" },
-        { name: "TailwindCSS", category: "frontend" },
-        { name: "React Native", category: "frontend" },
-        { name: "Swift", category: "frontend" },
-        { name: "HIPAA", category: "database" },
-      ],
-    },
-    {
-      id: "3",
-      company: "IIT Delhi",
-      position: "R&D Intern",
-      location: "Delhi",
-      timeline: "Apr 2024 - Jul 2024",
-      type: "Research(paid)",
-      logo: "/images/indian-institute-of-technology-delhi-logo-png_seeklogo-483677.png",
-      description: [
-        "Engineered a Vision Transformer (ViT) model for Multistage sleep classification with PPG signal, setting a global benchmark accuracy of 97.70%.",
-        "Integrated a real-time sleep-stage web dashboard, boosting data accessibility and user engagement by 45%.",
-        "Principal author of a research paper under publication in IEEE Journal of Biomedical and Health Informatics (JBHI).",
-        "Contributed to the development and integration of a web dashboard to showcase real-time sleep stage insights.",
-      ],
-      skills: [
-        { name: "React JS", category: "frontend" },
-        { name: "DL-Transformers", category: "ai" },
-        { name: "Python", category: "backend" },
-        { name: "Docker", category: "backend" },
-        { name: "GCP", category: "backend" },
-      ],
-    },
-    {
-      id: "4",
-      company: "WhiteLabel Digital Services",
+      company: "AK INFO PARK",
       position: "Software Developer Intern",
-      location: "Remote",
-      timeline: "Jun 2023 - Aug 2023",
-      type: "Internship(paid)",
-      logo: "/images/whitelabel.png",
+      location: "Tamil Nadu, India",
+      timeline: "May 2024 – Oct 2024",
+      type: "Internship",
+      logo: null,
       description: [
-        "Designed and built an EdTech website from scratch, aligning UI with Figma for enhanced user engagement.",
-        "Improved application stability with interactive UI forms, achieving 91% test coverage and reducing critical errors by 60%, while optimizing backend API communication to reduce response time by 20 seconds per request.",
-        "Developed and integrated a live static landing page for EDULAKE, an edutech website, ensuring seamless data fetching and API integration.",
+        "Built authenticated REST API applications using Python and Django, handling JSON data processing pipelines and third-party integrations.",
+        "Containerized deployments using Docker, reducing environment setup time by 60% and improving CI/CD reliability.",
       ],
       skills: [
-        { name: "React JS", category: "frontend" },
-        { name: "Redux", category: "frontend" },
-        { name: "Jest", category: "database" },
-        { name: "Express", category: "backend" },
-        { name: "TypeScript", category: "frontend" },
-        { name: "Bootstrap", category: "frontend" },
-      ],
-    },
-    {
-      id: "5",
-      company: "GirlScript Summer of Code",
-      position: "Open Source Contributor",
-      location: "Remote",
-      timeline: "Mar 2023 - May 2023",
-      type: "Open Source",
-      logo: "/images/gssoc.jpg",
-      description: [
-        "Contributed to multiple open-source projects, focusing on web development and documentation",
-        "Collaborated with developers worldwide to improve project features and fix bugs",
-        "Enhanced project documentation and added new features to improve user experience",
-      ],
-      skills: [
-        { name: "React", category: "frontend" },
-        { name: "Git", category: "database" },
-        { name: "Open Source", category: "backend" },
-        { name: "Documentation", category: "backend" },
-      ],
-    },
-    {
-      id: "6",
-      company: "IITRAM",
-      position: "Summer Research Intern",
-      location: "Ahmedabad",
-      timeline: "May 2023 - July 2023",
-      type: "Research(paid)",
-      logo: "/images/iitram.png",
-      description: [
-        "Superheaded the development of SHAKTI Bot, a fully autonomous robot with 80% cost-effective hardware.",
-        "Optimized route planning using ROS, SLAM, and ML algorithms, delivering 35% better performance and 75% faster response than RL methods.",
-        "Integrated YOLOv8 and deep learning for precise segmentation enabling smooth navigation.",
-      ],
-      skills: [
-        { name: "ROS", category: "backend" },
-        { name: "SLAM", category: "ai" },
-        { name: "YOLOv8", category: "ai" },
-        { name: "Deep Learning", category: "ai" },
-        { name: "Computer Vision", category: "ai" },
         { name: "Python", category: "backend" },
-      ],
-    },
-    {
-      id: "7",
-      company: "IITRAM",
-      position: "Machine Learning Research Intern",
-      location: "Ahmedabad",
-      timeline: "Dec. 2022 - Feb. 2023",
-      type: "Research",
-      logo: "/images/iitram.png",
-      description: [
-        "Led data preprocessing and machine learning model development for computer vision, focusing on tasks like tumor detection and short circuit localization in transformers.",
-        "Implemented neural networks and image processing for accurate placement in object detection of automobile parts using live CCTV footage data.",
-      ],
-      skills: [
-        { name: "Computer Vision", category: "ai" },
-        { name: "Deep Learning", category: "ai" },
-        { name: "Neural Networks", category: "ai" },
-        { name: "Image Processing", category: "ai" },
-        { name: "Python", category: "backend" },
-        { name: "TensorFlow", category: "ai" },
+        { name: "Django", category: "backend" },
+        { name: "REST APIs", category: "backend" },
+        { name: "Docker", category: "backend" },
+        { name: "CI/CD", category: "backend" },
       ],
     },
   ]
@@ -543,24 +435,21 @@ const Experience = () => {
                   >
                     <motion.div
                       whileHover={{ scale: 1.2 }}
-                      className={`${isMobile ? "w-4 h-4" : "w-5 h-5"} rounded-full ${
-                        expandedId === experience.id ? "ring-3 ring-green-500" : ""
-                      } border-3 border-black shadow-lg flex items-center justify-center`}
+                      className={`${isMobile ? "w-4 h-4" : "w-5 h-5"} rounded-full ${expandedId === experience.id ? "ring-3 ring-green-500" : ""
+                        } border-3 border-black shadow-lg flex items-center justify-center`}
                       style={{
                         background: `linear-gradient(to right, 
-                          ${
-                            scrollProgress < 0.33
-                              ? "rgb(34, 197, 94)"
-                              : scrollProgress < 0.66
-                                ? "rgb(59, 130, 246)"
-                                : "rgb(168, 85, 247)"
-                          }, 
-                          ${
-                            scrollProgress < 0.33
+                          ${scrollProgress < 0.33
+                            ? "rgb(34, 197, 94)"
+                            : scrollProgress < 0.66
                               ? "rgb(59, 130, 246)"
-                              : scrollProgress < 0.66
-                                ? "rgb(168, 85, 247)"
-                                : "rgb(34, 197, 94)"
+                              : "rgb(168, 85, 247)"
+                          }, 
+                          ${scrollProgress < 0.33
+                            ? "rgb(59, 130, 246)"
+                            : scrollProgress < 0.66
+                              ? "rgb(168, 85, 247)"
+                              : "rgb(34, 197, 94)"
                           })`,
                       }}
                     >
@@ -594,9 +483,8 @@ const Experience = () => {
               whileHover={{ scale: 1.2 }}
               whileTap={{ scale: 0.9 }}
               onClick={() => scrollToExperience(experience.id)}
-              className={`${isMobile ? "w-2 h-2" : "w-2.5 h-2.5"} rounded-full transition-all duration-200 ${
-                expandedId === experience.id ? "bg-green-500" : "bg-gray-600 hover:bg-gray-500"
-              }`}
+              className={`${isMobile ? "w-2 h-2" : "w-2.5 h-2.5"} rounded-full transition-all duration-200 ${expandedId === experience.id ? "bg-green-500" : "bg-gray-600 hover:bg-gray-500"
+                }`}
               aria-label={`Go to ${experience.position}`}
             />
           ))}

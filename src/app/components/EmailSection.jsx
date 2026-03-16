@@ -6,9 +6,9 @@ import Link from "next/link";
 import Image from "next/image";
 import emailjs from '@emailjs/browser';
 
-const EMAILJS_SERVICE_ID = 'service_xwuvcwu'; // <-- Replace with your EmailJS service ID
-const EMAILJS_TEMPLATE_ID = 'template_3adubes'; // <-- Replace with your EmailJS template ID
-const EMAILJS_PUBLIC_KEY = 'KqO9nRqlWeW330EQe'; // <-- Your EmailJS public key
+const EMAILJS_SERVICE_ID = 'service_r31oi6e'; // <-- Replace with your EmailJS service ID
+const EMAILJS_TEMPLATE_ID = 'template_0ros6cf'; // <-- Replace with your EmailJS template ID
+const EMAILJS_PUBLIC_KEY = 'vSqY9NKFlbU78z4Wa'; // <-- Your EmailJS public key
 
 const EmailSection = () => {
   const [emailSubmitted, setEmailSubmitted] = useState(false);
@@ -66,10 +66,10 @@ const EmailSection = () => {
           I&apos;m currently looking for new opportunities, my inbox is always open. Whether you have a question or just want to say hi, I&apos;ll try my best to get back to you!
         </p>
         <div className="flex flex-row gap-3 justify-center mb-8">
-          <Link href="https://github.com/ShristiSharan">
+          <Link href="https://github.com/rajeshrj-git">
             <Image src={GithubIcon} alt="Github Icon" />
           </Link>
-          <Link href="https://www.linkedin.com/in/shristi-sharan-605543227/">
+          <Link href="https://www.linkedin.com/in/rajeshn2003">
             <Image src={LinkedinIcon} alt="Linkedin Icon" />
           </Link>
         </div>
@@ -84,7 +84,7 @@ const EmailSection = () => {
               id="email"
               required
               className="bg-[#18191E] border border-[#33353F] placeholder-[#9CA2A9] text-gray-100 text-sm rounded-lg block w-full p-2.5 focus:ring-2 focus:ring-green-400 focus:border-green-400 transition-all"
-              placeholder="shristisharan05@gmail.com"
+              placeholder="rajeshnadarajan2003@gmail.com"
             />
           </div>
           <div>

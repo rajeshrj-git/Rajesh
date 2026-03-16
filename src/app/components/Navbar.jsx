@@ -8,11 +8,10 @@ import MenuOverlay from "./MenuOverlay";
 
 const navLinks = [
   { title: "About", path: "#about" },
-  { title: "Expertise", path: "#expertise" },
+  { title: "Skills", path: "#expertise" },
   { title: "Projects", path: "#projects" },
   { title: "Experience", path: "#experience" },
-  { title: "Publication", path: "#publications" },
-  { title: "Extra's", path: "#extras" },
+  { title: "Contact", path: "#contact" },
 ];
 
 const Navbar = () => {

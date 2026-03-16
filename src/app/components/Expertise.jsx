@@ -11,33 +11,33 @@ const expertiseData = [
     {
       icon: <BsCodeSlash size={28} />,
       heading: 'Software Development',
-      text: 'Designed scalable full-stack systems- Frontend, Backend, CI/CD, Testing experience.',
+      text: 'Designed scalable full-stack systems- Frontend, Backend, CI/CD experience.',
     },
     {
       icon: <LuBrainCircuit size={28} />,
       heading: 'AI/ML & Deep Learning',
-      text: 'Worked on LLMs, ViTs, and CV research. Skilled in ML pipelines, DL models, and generative AI.',
+      text: 'Worked on LLMs, and CV research. Skilled in ML pipelines, DL models, and generative AI.',
     },
     {
       icon: <MdComputer size={28} />,
-      heading: 'Frontend Dev',
-      text: 'UI/UX enthusiast with React, Next.js, Three.js, HTML, and CSS expertise for responsive design.',
-    },
-    {
-      icon: <AiOutlineMobile size={28} />,
-      heading: 'App Development',
-      text: 'Built cross-platform apps using React Native and Swift with clean architecture and strong UX.',
-    },
-    {
-      icon: <FaPen size={28} />,
-      heading: 'DSA & Open Source',
-      text: 'Strong in DSA. Contributed to GSSoC, ICPC, HacktoberFest. Open-source enthusiast.',
-    },
-    {
-      icon: <FaUserTie size={28} />,
-      heading: 'Leadership',
-      text: 'Led as GitHub Campus Ambassador. Managed teams and aligned tech with product strategy.',
+      heading: 'Backend Development',
+      text: 'Strong in FastAPI , Django and Flask. Skilled in database design and management.  ',
     }
+    // {
+    //   icon: <AiOutlineMobile size={28} />,
+    //   heading: 'App Development',
+    //   text: 'Built cross-platform apps using React Native and Swift with clean architecture and strong UX.',
+    // },
+    // {
+    //   icon: <FaPen size={28} />,
+    //   heading: 'DSA & Open Source',
+    //   text: 'Strong in DSA. Contributed to GSSoC, ICPC, HacktoberFest. Open-source enthusiast.',
+    // },
+    // {
+    //   icon: <FaUserTie size={28} />,
+    //   heading: 'Leadership',
+    //   text: 'Led as GitHub Campus Ambassador. Managed teams and aligned tech with product strategy.',
+    // }
   ];
   
 
